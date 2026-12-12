@@ -9,3 +9,12 @@ function srednia(array $liczby): float
 }
 
 echo srednia([2, 4, 6]) . PHP_EOL;
+
+function srednia_wazona(float $a, float $b): float
+{
+    $wagaA = 7;
+    $wagaB = 3;
+    return ($a * $wagaA + $b * $wagaB) / ($wagaA + $wagaB);
+}
+
+echo srednia_wazona(4, 5) . PHP_EOL;
