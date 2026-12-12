@@ -12,8 +12,8 @@ echo srednia([2, 4, 6]) . PHP_EOL;
 
 function srednia_wazona(float $a, float $b): float
 {
-    $wagaA = 7;
-    $wagaB = 3;
+    $wagaA = 8;
+    $wagaB = 2;
     return ($a * $wagaA + $b * $wagaB) / ($wagaA + $wagaB);
 }
 
